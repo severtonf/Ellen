@@ -1,0 +1,8 @@
+Versão final otimizada para celular.
+
+Arquivos:
+- index.html: convite principal com a imagem original e áreas clicáveis invisíveis.
+- presentes.html: página da lista de presentes no mesmo tema.
+- convite.png: imagem original enviada.
+
+Para testar, abra index.html no navegador do celular ou computador.
